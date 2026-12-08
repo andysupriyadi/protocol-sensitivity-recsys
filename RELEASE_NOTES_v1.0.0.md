@@ -1,9 +1,8 @@
 Release title: v1.0.0, version accompanying the JCTA manuscript
 
-This release contains the code, identifier-level splits, and result tables used in the article
-"Protocol Sensitivity in Offline Evaluation of E-Commerce Recommendation: A Comparison of Data
-Splits and Negative-Sampling Schemes on Amazon Reviews", prepared for submission to the Journal of Computing
-Theories and Applications.
+This release contains the code, identifier-level splits, and result tables behind a manuscript on
+evaluation-protocol sensitivity in e-commerce recommendation, prepared for submission to the
+Journal of Computing Theories and Applications.
 
 Included in this version:
 

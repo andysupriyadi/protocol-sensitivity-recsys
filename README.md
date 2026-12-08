@@ -1,9 +1,9 @@
-# Protocol Sensitivity in Offline Evaluation of E-Commerce Recommendation
+# protocol-sensitivity-recsys
 
-Code, identifier-level data splits, and result tables for the article *Protocol Sensitivity in
-Offline Evaluation of E-Commerce Recommendation: A Comparison of Data Splits and Negative-Sampling
-Schemes on Amazon Reviews*, prepared for submission to the *Journal of Computing Theories and Applications*
-(JCTA).
+Code, identifier-level data splits, and result tables accompanying a manuscript on how evaluation
+protocols affect offline comparisons of e-commerce recommenders, prepared for submission to the
+*Journal of Computing Theories and Applications* (JCTA). The full reference will be added here
+once the article is published.
 
 <!-- After the first Zenodo release, add the DOI badge here, e.g.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
