@@ -1,8 +1,8 @@
 # protocol-sensitivity-recsys
 
 Code, identifier-level data splits, and result tables accompanying a manuscript on how evaluation
-protocols affect offline comparisons of e-commerce recommenders, prepared for submission to the
-*Journal of Computing Theories and Applications* (JCTA). The full reference will be added here
+protocols affect offline comparisons of e-commerce recommenders, prepared for submission to a
+peer-reviewed journal. The full reference will be added here
 once the article is published.
 
 <!-- After the first Zenodo release, add the DOI badge here, e.g.

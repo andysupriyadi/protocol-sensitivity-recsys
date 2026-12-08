@@ -1,8 +1,8 @@
-Release title: v1.0.0, version accompanying the JCTA manuscript
+Release title: v1.0.0, initial public release
 
 This release contains the code, identifier-level splits, and result tables behind a manuscript on
-evaluation-protocol sensitivity in e-commerce recommendation, prepared for submission to the
-Journal of Computing Theories and Applications.
+evaluation-protocol sensitivity in e-commerce recommendation, prepared for submission to a
+peer-reviewed journal.
 
 Included in this version:
 
