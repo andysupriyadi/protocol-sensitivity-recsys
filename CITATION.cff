@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Protocol-sensitivity evaluation pipeline for offline e-commerce recommendation"
+abstract: >
+  Reproducible pipeline comparing data-split protocols, negative-sampling schemes, and tie handling
+  for the offline evaluation of classical recommendation models on the Amazon Reviews 2023 corpus.
+type: software
+authors:
+  - family-names: "Supriyadi"
+    given-names: "Andy"
+    email: "andy.supriyadi@staff.uns.ac.id"
+    orcid: "https://orcid.org/0009-0002-5285-2814"
+    affiliation: "Department of Informatics Engineering, Vocational School, Universitas Sebelas Maret; Doctoral Program in Engineering Science, Faculty of Engineering, Universitas Negeri Yogyakarta"
+license: MIT
+repository-code: "https://github.com/andysupriyadi/protocol-sensitivity-recsys"
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - offline evaluation
+  - recommender systems
+  - negative sampling
+  - data leakage
+  - temporal split
+  - tie handling
+  - reproducibility

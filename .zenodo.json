@@ -1,0 +1,35 @@
+{
+  "upload_type": "software",
+  "title": "Protocol sensitivity in offline evaluation of e-commerce recommendation: code, identifier-level splits, and result tables",
+  "description": "<p>This record archives the code, identifier-level data splits, and result tables for the article <em>Protocol Sensitivity in Offline Evaluation of E-Commerce Recommendation: A Comparison of Data Splits and Negative-Sampling Schemes on Amazon Reviews</em>, prepared for submission to the <em>Journal of Computing Theories and Applications</em>.</p><p>The study holds a suite of recommendation models and the data fixed and varies only the evaluation protocol: the train-test split (a random hold-out of one interaction per user, a hold-out of each user's latest interaction, and a single cut-off date applied to all users), the negative-sampling scheme used for ranking metrics (uniform or same-category), and the tie-handling rule. The comparison covers nine personalized recommenders and two reference baselines, applied to scenarios assembled from four product categories of Amazon Reviews 2023.</p><p>The archive contains the Python pipeline that reproduces every number reported in Tables 1 to 6 of the article, the bootstrap confidence intervals and Bonferroni-corrected pairwise tests behind them, a script that checks each figure quoted in the article against the outputs, and train-test splits that keep only identifier, rating, time, category, and negative-candidate columns. Review text from the corpus is not redistributed; SHA-256 checksums allow a rebuilt split to be compared with the version used in the experiments.</p>",
+  "creators": [
+    {
+      "name": "Supriyadi, Andy",
+      "affiliation": "Universitas Sebelas Maret; Universitas Negeri Yogyakarta",
+      "orcid": "0009-0002-5285-2814"
+    }
+  ],
+  "keywords": [
+    "recommender systems",
+    "offline evaluation",
+    "data leakage",
+    "negative sampling",
+    "temporal split",
+    "tie handling",
+    "reproducibility",
+    "Amazon Reviews 2023"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.18653/v1/2026.acl-long.147",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    }
+  ],
+  "notes": "The identifier-level splits are derived from the Amazon Reviews 2023 corpus (McAuley Lab) and remain subject to its terms of use. The code is released under the MIT License."
+}

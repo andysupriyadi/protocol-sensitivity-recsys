@@ -1,0 +1,10 @@
+# Package versions used to produce the published results (Python 3.14.5, Windows).
+matplotlib==3.11.0
+numpy==2.5.0
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.18.0
+
+# Needed only by src/download_corpus.py (stage 0). The corpus is loaded with a dataset script,
+# so install a version that still accepts trust_remote_code, e.g. pip install "datasets<4".
+# datasets

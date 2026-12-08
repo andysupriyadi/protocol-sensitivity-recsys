@@ -1,0 +1,26 @@
+# Raw corpus files and full scenario files contain review text from Amazon Reviews 2023.
+# They are not redistributed; only the identifier-level splits in scenarios_public/ are tracked.
+/data/
+/scenarios/
+/scenarios_rebuilt/
+/research_dataset/
+
+# Intermediate files
+/cache/
+*.pkl
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

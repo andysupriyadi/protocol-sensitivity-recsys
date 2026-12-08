@@ -1,0 +1,7 @@
+scenario,protocol,n_train,n_test,frac_test_with_later_TRAIN_interaction_of_same_user,frac_test_item_with_later_TRAIN_interaction_by_others
+scenario_2cat,user_temporal,177959,19847,0.0,0.5764095329268907
+scenario_2cat,random_loo,177959,19847,0.8697032297072606,0.8154884869249761
+scenario_2cat,global_temporal,158245,11125,0.0,0.0
+scenario_4cat,user_temporal,433169,39108,0.0,0.5876802700214789
+scenario_4cat,random_loo,433169,39108,0.8886928505676588,0.8358647846987829
+scenario_4cat,global_temporal,377821,20567,0.0,0.0

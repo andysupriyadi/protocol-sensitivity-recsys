@@ -1,0 +1,13 @@
+scenario,neg_scheme,protocol_A,protocol_B,kendall_tau,p_value,n_models
+scenario_2cat,samecat,random_loo,user_temporal,0.964,0.0,11
+scenario_2cat,samecat,random_loo,global_temporal,0.964,0.0,11
+scenario_2cat,samecat,user_temporal,global_temporal,1.0,0.0,11
+scenario_2cat,uniform,random_loo,user_temporal,1.0,0.0,11
+scenario_2cat,uniform,random_loo,global_temporal,0.964,0.0,11
+scenario_2cat,uniform,user_temporal,global_temporal,0.964,0.0,11
+scenario_4cat,samecat,random_loo,user_temporal,0.927,0.0,11
+scenario_4cat,samecat,random_loo,global_temporal,0.855,0.0,11
+scenario_4cat,samecat,user_temporal,global_temporal,0.927,0.0,11
+scenario_4cat,uniform,random_loo,user_temporal,1.0,0.0,11
+scenario_4cat,uniform,random_loo,global_temporal,0.964,0.0,11
+scenario_4cat,uniform,user_temporal,global_temporal,0.964,0.0,11

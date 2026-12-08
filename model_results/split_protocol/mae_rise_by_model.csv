@@ -1,0 +1,9 @@
+model,scenario_2cat,scenario_4cat
+CBF_both,21.77,28.73
+CBF_catalog,19.96,25.58
+CBF_text,21.69,29.15
+CF_User,15.59,21.47
+Item_KNN,16.8,24.75
+MF,17.34,23.72
+MostPopular,15.0,20.34
+Random,14.61,20.72
