@@ -5,8 +5,7 @@ protocols affect offline comparisons of e-commerce recommenders, prepared for su
 peer-reviewed journal. The full reference will be added here
 once the article is published.
 
-<!-- After the first Zenodo release, add the DOI badge here, e.g.
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24964390.svg)](https://doi.org/10.5281/zenodo.24964390)
 
 Code: Andy Supriyadi<sup>1,2</sup> ([ORCID](https://orcid.org/0009-0002-5285-2814))
 
@@ -43,6 +42,7 @@ bootstrap confidence intervals and pairwise tests that the tables summarize.
 | `src/run_recommendation_models.py` | Model suite, evaluation, tie handling, negative sampling, bootstrap intervals, paired tests. |
 | `src/split_protocol_sensitivity.py` | The three split protocols, leakage diagnostics, and the rank-reversal analysis. |
 | `src/verify_manuscript_numbers.py` | Recomputes each figure quoted in the article from the outputs and reports any mismatch. |
+| `src/supplementary_checks.py` | Rating shift by protocol and Kendall's tau without the baselines (Sections 4.3 and 4.5). |
 | `src/export_identifier_splits.py` | Writes the identifier-level splits in `scenarios_public/` and their checksums. |
 | `figures/fig1_research_design.py` | Draws Figure 1 of the article. |
 | `scenarios_public/` | Identifier-level train/test splits for every scenario, with `MANIFEST.csv`. |
@@ -129,6 +129,7 @@ python src/build_scenarios.py              # full scenario files in scenarios/ (
 python src/run_recommendation_models.py    # model_results/all_results.csv and related tables
 python src/split_protocol_sensitivity.py   # model_results/split_protocol/
 python src/verify_manuscript_numbers.py    # checks the figures quoted in the article
+python src/supplementary_checks.py         # rating shift and tau without baselines
 python src/export_identifier_splits.py     # scenarios_public/ (only needed after a fresh build)
 python figures/fig1_research_design.py     # Figure 1
 ```
@@ -148,6 +149,8 @@ The table below links each output to the article.
 | `model_results/split_protocol/table4_kendall_tau.csv`, `order_reversals.csv` | Table 4 and Section 4.5 |
 | `model_results/all_results.csv` (tie columns) | Table 5 |
 | `model_results/all_results.csv` (`uniform` and `samecat` rows) | Table 6 |
+| `model_results/split_protocol/rating_shift.csv` | Section 4.3 (rating shift by protocol) |
+| `model_results/split_protocol/kendall_tau_personalized.csv` | Section 4.5 (tau without baselines) |
 | `model_results/paired_tests.csv` | Bonferroni-corrected pairwise comparisons (Section 3.7) |
 | `model_results/split_protocol/verification_report.md` | Check of the figures quoted in the text |
 

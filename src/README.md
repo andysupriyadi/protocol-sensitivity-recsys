@@ -15,7 +15,9 @@ scripts and the data folders sit side by side in a single folder.
    their leakage, evaluates the same models, and writes the files in `model_results/split_protocol/`.
 4. `verify_manuscript_numbers.py` recomputes the figures quoted in the article and writes
    `verification_report.md`.
-5. `export_identifier_splits.py` writes the identifier-level splits and `MANIFEST.csv` to
+5. `supplementary_checks.py` computes the rating shift by protocol and Kendall's tau on the nine
+   personalized models (`rating_shift.csv`, `kendall_tau_personalized.csv`).
+6. `export_identifier_splits.py` writes the identifier-level splits and `MANIFEST.csv` to
    `scenarios_public/`. It is needed only after a fresh build.
 
 Hyperparameters, the random seed, and the number of bootstrap resamples are defined as constants

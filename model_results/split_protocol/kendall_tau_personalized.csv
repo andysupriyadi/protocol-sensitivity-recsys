@@ -1,0 +1,13 @@
+scenario,neg_scheme,protocol_A,protocol_B,kendall_tau,p_value,n_models
+scenario_2cat,samecat,random_loo,user_temporal,0.9444444444444445,4.96031746031746e-05,9
+scenario_2cat,samecat,random_loo,global_temporal,0.9444444444444445,4.96031746031746e-05,9
+scenario_2cat,samecat,user_temporal,global_temporal,1.0,5.5114638447971785e-06,9
+scenario_2cat,uniform,random_loo,user_temporal,1.0,5.5114638447971785e-06,9
+scenario_2cat,uniform,random_loo,global_temporal,0.9444444444444445,4.96031746031746e-05,9
+scenario_2cat,uniform,user_temporal,global_temporal,0.9444444444444445,4.96031746031746e-05,9
+scenario_4cat,samecat,random_loo,user_temporal,0.8888888888888888,0.00024250440917107584,9
+scenario_4cat,samecat,random_loo,global_temporal,0.8333333333333334,0.0008542768959435626,9
+scenario_4cat,samecat,user_temporal,global_temporal,0.9444444444444445,4.96031746031746e-05,9
+scenario_4cat,uniform,random_loo,user_temporal,1.0,5.5114638447971785e-06,9
+scenario_4cat,uniform,random_loo,global_temporal,1.0,5.5114638447971785e-06,9
+scenario_4cat,uniform,user_temporal,global_temporal,1.0,5.5114638447971785e-06,9

@@ -125,6 +125,24 @@ intervals under both protocols. Columns: `scenario`, `neg_scheme`, `protocol_A`,
 `model_1`, `model_2`. The released file contains the header only, because no such reversal was
 found.
 
+### `rating_shift.csv`
+
+Written by `src/supplementary_checks.py`.
+
+| Column | Description |
+|---|---|
+| `scenario`, `protocol` | As above. |
+| `n_test` | Evaluated test instances (users and items seen in training). |
+| `mean_train`, `mean_test` | Mean rating of the training set and of the evaluated test instances. |
+| `shift` | `mean_test` minus `mean_train`. |
+| `share_5star_test` | Share of five-star ratings among the evaluated test instances. |
+| `MAE_Random` | MAE of a constant prediction equal to `mean_train` (the Random row of Table 2). |
+
+### `kendall_tau_personalized.csv`
+
+As `table4_kendall_tau.csv`, but computed on the nine personalized models only (Random and
+MostPopular excluded).
+
 ### `mae_rise_by_model.csv`
 
 Relative increase of MAE from `random_loo` to `global_temporal`, in percent, for each
